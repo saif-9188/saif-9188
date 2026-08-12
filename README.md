@@ -1,15 +1,16 @@
-```markdown
 <div align="center">
 
-# Hi, I'm Saif Altharwa 👋
+# 👋 Hi, I'm Saif Altharwa
 
 ### Computer Science Graduate | Software Development • AI • Data • Automation
 
-Building intelligent systems, scalable applications, data-driven solutions, and automated workflows.
+**Building software applications, intelligent systems, data-driven solutions, and automated workflows.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://my-two-psi-13.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Saif_Altharwa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/selectsaif)
-[![Email](https://img.shields.io/badge/Email-Saifaltharwa%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Saifaltharwa@gmail.com)
+<br>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://my-two-psi-13.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/selectsaif)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:Saifaltharwa@gmail.com)
 
 </div>
 
@@ -17,57 +18,59 @@ Building intelligent systems, scalable applications, data-driven solutions, and 
 
 ## 👨‍💻 About Me
 
-I'm a **Computer Science graduate** from the **University of Tabuk** with hands-on experience in software development, artificial intelligence, data systems, automation, and web technologies.
+I'm a **Computer Science graduate from the University of Tabuk** with hands-on experience in **software development, data-driven systems, database management, data analysis, AI, and automation**.
 
-I enjoy transforming real-world business requirements into practical technical solutions — from building full-stack web platforms and Android applications to designing automation workflows, integrating APIs, analyzing data, and developing AI-powered systems.
+I enjoy transforming real-world business requirements into practical technical solutions — from developing web platforms and Android applications to building intelligent automation workflows, integrating APIs, managing databases, and turning raw data into actionable insights.
 
-My experience includes working with **Python, Java, JavaScript, PHP, SQL, MongoDB, React.js, n8n, Power BI**, and modern web technologies.
+My technical experience includes **Python, Java, JavaScript, PHP, SQL, MongoDB, React.js, Next.js, n8n, Power BI**, Android development, and modern web technologies.
 
-- 💻 Building web platforms and software applications
-- 🤖 Developing AI-powered tools and intelligent automation
-- ⚙️ Designing automated workflows and API integrations
-- 📊 Transforming raw data into actionable insights
-- 🗄️ Working with SQL, NoSQL, data modeling, and data-driven systems
-- 📱 Building Android applications
-- 🌐 Developing scalable and responsive web experiences
-- 🚀 Interested in solving real-world problems through software, AI, data, and automation
+* 💻 Develop web platforms and software applications
+* 📱 Build native Android applications
+* 🤖 Develop AI-powered tools and intelligent automation
+* ⚙️ Design automated workflows and API integrations
+* 📊 Analyze data and build dashboards for decision-making
+* 🗄️ Work with SQL, NoSQL, data modeling, and data-driven systems
+* 🌐 Build responsive and scalable web experiences
+* 🚀 Focused on solving real-world problems through software, AI, data, and automation
 
 ---
 
-# 🛠️ Technical Stack
+## 🛠️ Tech Stack
 
-### Programming Languages
+### 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,php" />
+  <img src="https://skillicons.dev/icons?i=python,java,javascript,php" alt="Programming Languages" />
 </p>
 
-### Web & Software Development
+### 🌐 Web Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,typescript,tailwind,nodejs" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,typescript,tailwind" alt="Web Development" />
 </p>
 
-### Databases & Data
+### 📱 Mobile Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio" alt="Mobile Development" />
 </p>
 
-`SQL` • `NoSQL` • `Data Modeling` • `Pandas` • `NumPy` • `Matplotlib` • `Power BI` • `Excel`
-
-### AI & Automation
+### 🗄️ Databases & Data
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="Databases" />
 </p>
 
-`AI Automation` • `n8n Workflows` • `API Integration` • `Chatbot Development` • `Text Extraction`
+**SQL • NoSQL • Data Modeling • Pandas • NumPy • Matplotlib • Power BI • Excel**
 
-### Development Tools
+### 🤖 AI & Automation
+
+**AI Automation • n8n Workflows • API Integration • Chatbot Development • Text Extraction • Intelligent Automation**
+
+### 🔧 Tools & Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,vercel" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,vercel" alt="Development Tools" />
 </p>
 
 ---
@@ -76,221 +79,238 @@ My experience includes working with **Python, Java, JavaScript, PHP, SQL, MongoD
 
 ## 🍕 Multi-Tenant Restaurant Ordering & Analytics Platform
 
-**Tetra Pizza • Trwaga • Tawouk • Burgreez**
+### Tetra Pizza • Trwaga • Tawouk • Burgreez
 
-A multi-brand digital platform designed to support restaurant operations, online ordering, centralized management, and operational analytics across four restaurant brands.
+A multi-brand digital platform developed to support **restaurant operations, online ordering, centralized management, and operational analytics** across four restaurant brands.
 
-### Key Highlights
+### ✨ Key Highlights
 
-- Architected and developed web platforms for **4 restaurant brands**
-- Built integrated digital ordering functionality
-- Designed scalable ordering workflows for order management and tracking
-- Developed a **unified administration approach** for managing multiple brands
-- Structured operational data for centralized monitoring
-- Built data workflows for analyzing restaurant performance
-- Analyzed metrics such as:
-  - Top-selling products
-  - Ordering trends
-  - Operational performance
-  - Customer behavior
-- Reduced operational complexity by centralizing digital systems
-- Applied system design, database structuring, and performance optimization principles
+* Architected and developed web platforms supporting **4 restaurant brands**
+* Built integrated digital ordering functionality
+* Developed scalable ordering workflows for order management and tracking
+* Designed a unified administration approach for managing multiple brands
+* Structured operational data for centralized monitoring
+* Engineered data workflows for analyzing restaurant performance
+* Analyzed key operational metrics including:
 
-### Live Platforms
+  * Top-selling products
+  * Ordering trends
+  * Performance metrics
+  * Customer behavior
+* Reduced operational complexity by centralizing digital systems
+* Applied principles of **system design, database structuring, and performance optimization**
 
-| Brand | Website |
-|---|---|
-| 🍕 Tetra Pizza | [tetrapizza.com](https://tetrapizza.com/) |
-| 🍔 Burgreez | [burgreez.com](https://burgreez.com/) |
-| 🍳 Trwaga | [trwaga.com](https://trwaga.com/) |
-| 🍗 Tawouk | [tawouk.com](https://tawouk.com/) |
+### 🌐 Live Platforms
 
-**Areas:** `Web Development` `System Design` `Data Analytics` `Database Design` `Automation` `Digital Ordering`
+| Brand              | Live Website                              |
+| :----------------- | :---------------------------------------- |
+| 🍕 **Tetra Pizza** | [tetrapizza.com](https://tetrapizza.com/) |
+| 🍔 **Burgreez**    | [burgreez.com](https://burgreez.com/)     |
+| 🍳 **Trwaga**      | [trwaga.com](https://trwaga.com/)         |
+| 🍗 **Tawouk**      | [tawouk.com](https://tawouk.com/)         |
+
+**`Web Development` • `System Design` • `Data Analytics` • `Database Design` • `Automation` • `Digital Ordering`**
 
 ---
 
 ## 📱 Wardak — Android Application
 
-A native Android application designed and developed to provide a modern digital experience for daily Islamic remembrance and personal dhikr tracking.
+A native Android application designed and developed to provide a modern digital experience for **daily Islamic remembrance and personal Dhikr tracking**.
 
-### Key Features
+### ✨ Key Features
 
-- Native Android application
-- Modern mobile user interface
-- Daily Dhikr and Azkar experience
-- Digital Tasbeeh functionality
-- Favorites management
-- Daily progress tracking
-- Streak tracking
-- Local user preferences
-- Scheduled notifications
-- Google Play integration
-- In-app support functionality
+* Native Android application
+* Modern UI built with Jetpack Compose
+* Daily Dhikr and Azkar
+* Digital Tasbeeh
+* Favorites management
+* Daily progress tracking
+* Streak tracking
+* Local user preferences
+* Scheduled notifications
+* Google Play integration
+* In-app support functionality
 
-### Engineering
+### ⚙️ Engineering
 
-The application was developed using modern Android development practices with focus on maintainability, user experience, and structured application architecture.
+Developed using modern Android technologies with a focus on **maintainability, structured architecture, performance, and user experience**.
 
-**Technologies:** `Kotlin` `Jetpack Compose` `Android` `DataStore` `WorkManager` `Google Play`
+**`Kotlin` • `Jetpack Compose` • `Android` • `DataStore` • `WorkManager` • `Google Play`**
 
 ---
 
 ## 🤖 AI-Powered Personal Assistant
 
-An intelligent automation system designed to reduce repetitive administrative work by connecting communication and scheduling services.
+An intelligent automation system integrating communication and scheduling services to automate repetitive administrative workflows.
 
-### What It Does
+### ✨ Capabilities
 
-- Integrates calendar and email APIs
-- Automates scheduling workflows
-- Handles reminders and recurring tasks
-- Automates communication workflows
-- Reduces manual coordination
-- Improves response efficiency
-- Reduces human error in repetitive processes
+* Calendar API integration
+* Email API integration
+* Automated scheduling workflows
+* Automated reminders
+* Communication workflow automation
+* Reduced manual coordination
+* Improved response efficiency
+* Reduced human error in repetitive processes
 
-### Technology
-
-`n8n` • `API Integration` • `AI Automation` • `Workflow Automation`
+**`n8n` • `API Integration` • `AI Automation` • `Workflow Automation`**
 
 ---
 
 ## 🧾 Intelligent Text Extraction Bot
 
-Automation solution designed to extract structured information from invoices and images.
+An intelligent automation solution designed to extract structured information from **invoices and images**.
 
-### Capabilities
+### ✨ Capabilities
 
-- Processes invoices and image-based documents
-- Extracts useful structured information
-- Automates repetitive data-entry processes
-- Reduces manual processing
-- Improves data consistency and accuracy
+* Processes invoices and image-based documents
+* Extracts structured information
+* Automates repetitive data-entry processes
+* Reduces manual processing
+* Improves data consistency and accuracy
 
-**Areas:** `AI` `Automation` `Text Extraction` `Data Processing`
+**`AI` • `Automation` • `Text Extraction` • `Data Processing`**
 
 ---
 
 ## 🤖 Telegram Ordering Chatbot
 
-Automated restaurant ordering system built around Telegram.
+An automated restaurant ordering chatbot developed around **Telegram and API integrations**.
 
-### Features
+### ✨ Features
 
-- Automated customer interaction
-- Restaurant ordering through Telegram
-- API-based system integration
-- Automated order processing
-- Reduced dependency on manual customer service workflows
+* Automated customer interaction
+* Restaurant ordering through Telegram
+* API-based integrations
+* Automated order processing
+* Streamlined customer ordering workflows
 
-**Areas:** `Chatbots` `Telegram` `APIs` `Automation` `Ordering Systems`
+**`Telegram` • `Chatbots` • `API Integration` • `Automation` • `Ordering Systems`**
 
 ---
 
 ## 📊 Customer Service Data Analysis & Optimization
 
-Data analysis project focused on transforming customer service data into actionable operational insights.
+A data analysis project focused on transforming customer service data into actionable operational insights.
 
-### Work Performed
+### ✨ Key Work
 
-- Cleaned and processed customer service datasets using Python
-- Structured data for analysis
-- Created reports and dashboards
-- Identified operational trends
-- Supported data-driven decision-making
-- Improved performance monitoring
+* Cleaned and processed customer service datasets using Python
+* Prepared and structured data for analysis
+* Created analytical reports and dashboards
+* Identified operational trends
+* Supported data-driven decision-making
+* Improved performance monitoring
 
-**Technologies:** `Python` `Pandas` `Power BI` `Excel`
+**`Python` • `Pandas` • `Power BI` • `Excel` • `Data Analysis`**
 
 ---
 
 ## 📈 Customer Feedback Analytics System
 
-A feedback collection and analytics solution designed to turn customer feedback into measurable insights.
+A feedback collection and analytics system designed to transform customer feedback into measurable operational insights.
 
-### Features
+### ✨ Features
 
-- QR-based feedback collection
-- Automated data processing
-- Customer feedback analysis
-- Identification of recurring issues
-- Performance monitoring
-- Data-driven operational insights
+* QR-based feedback collection
+* Automated data processing
+* Customer feedback analysis
+* Identification of recurring issues
+* Performance monitoring
+* Data-driven operational insights
 
-**Areas:** `Data Analytics` `Automation` `Customer Experience`
+**`Data Analytics` • `Automation` • `Customer Experience` • `Data Processing`**
 
 ---
 
 ## 🌐 ATRASCON Company Website
 
-Designed and developed a complete corporate website from scratch.
+Designed and developed a complete corporate website from scratch to strengthen the company's digital presence and project showcasing.
 
-### Objectives
+### ✨ Objectives
 
-- Establish a professional digital presence
-- Improve company branding
-- Showcase company projects and services
-- Deliver a modern and responsive web experience
+* Establish a professional digital presence
+* Improve company branding
+* Showcase company projects and services
+* Deliver a modern and responsive web experience
 
-**Areas:** `Web Development` `UI/UX` `Responsive Design`
+**`Web Development` • `UI/UX` • `Responsive Design`**
+
+---
+
+## 🏗️ Construction Project Management System
+
+My university graduation project — a **web-based project management system** developed for tracking construction projects.
+
+The system was designed to support structured project tracking and improve visibility into construction project activities.
+
+**`Web Development` • `Project Management` • `System Development`**
 
 ---
 
 # 💼 Professional Experience
 
-### Digital Advertising & Data Systems Specialist
+## Digital Advertising & Data Systems Specialist
+
 **Aollaa Company LTD**
 
-`Sep 2025 – Mar 2026` • Tabuk, Saudi Arabia
+📍 Tabuk, Saudi Arabia
+📅 September 2025 — March 2026
 
-- Analyzed campaign and customer data using **Python and Power BI**
-- Generated insights and reports to improve marketing performance
-- Developed automation workflows for marketing and operational processes
-- Contributed to web development and system improvements
-- Integrated digital tools and platforms to improve operational efficiency
-- Supported data-driven decision-making through analytics
+* Analyzed campaign and customer data using **Python and Power BI** to support data-driven decision-making
+* Generated insights and reports to improve marketing performance and targeting accuracy
+* Developed automation workflows to streamline marketing and operational processes
+* Collaborated on web-related tasks and system improvements
+* Supported integration of digital tools and platforms
+* Improved operational efficiency through automation and data-driven solutions
 
 ---
 
 # 🎓 Education
 
-### Bachelor of Computer Science
+## Bachelor of Computer Science
+
 **University of Tabuk**
 
-`2020 – 2024`
+📍 Tabuk, Saudi Arabia
+📅 2020 — 2024
 
-### Graduation Project
+### 🎓 Graduation Project
 
-Developed a **web-based project management system** designed for tracking construction projects.
+Developed a **web-based project management system for tracking construction projects**.
 
-### Cooperative Training
+### 🏥 Cooperative Training
 
 **Ministry of Health — Tabuk Region**
 
-Gained practical exposure to IT support and system operations in a real-world environment.
+Gained practical exposure to **IT support and system operations** in a real-world environment.
 
 ---
 
 # 🏅 Certifications
 
-### IBM SkillsBuild
+### 🤖 IBM SkillsBuild
+
 **Generative AI for Software Development**
 
-### NEOM / Attaa Digital
+### 🔐 NEOM / Attaa Digital
+
 **Cybersecurity Skills Development Camp**
 
-### STC Training Program
+### 🌐 STC Training Program
+
 **Fiber Optic Fundamentals**
 
 ---
 
-# 📊 GitHub Activity
+# 📊 GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=saif-9188&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=saif-9188&show_icons=true&hide_border=true&rank_icon=github" alt="Saif's GitHub Stats" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saif-9188&layout=compact&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saif-9188&layout=compact&hide_border=true" alt="Most Used Languages" />
 
 </div>
 
@@ -298,9 +318,13 @@ Gained practical exposure to IT support and system operations in a real-world en
 
 # 🌐 Portfolio
 
-Want to see more of my work, experience, and certifications?
+<div align="center">
 
-### [Visit My Portfolio →](https://my-two-psi-13.vercel.app/)
+### Explore my projects, experience, skills, and certifications.
+
+[![View Portfolio](https://img.shields.io/badge/View_My_Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://my-two-psi-13.vercel.app/)
+
+</div>
 
 ---
 
@@ -308,25 +332,16 @@ Want to see more of my work, experience, and certifications?
 
 I'm interested in opportunities and collaborations involving:
 
-**Software Development • Artificial Intelligence • Data Systems • Automation • Web Development**
-
-<p>
-  <a href="mailto:Saifaltharwa@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/selectsaif">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://my-two-psi-13.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-View_My_Work-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
-
----
+**Software Development • Artificial Intelligence • Data Systems • Automation • Web & Mobile Development**
 
 <div align="center">
 
-### Building software. Automating workflows. Turning data into solutions.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/selectsaif)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:Saifaltharwa@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View_My_Work-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://my-two-psi-13.vercel.app/)
+
+<br>
+
+### 💡 Building software. Automating workflows. Turning data into solutions.
 
 </div>
-```
